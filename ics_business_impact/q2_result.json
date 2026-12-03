@@ -1,0 +1,12 @@
+{
+  "query": "Q2 开通前后30天自对比",
+  "cohort_host_cnt": 1106,
+  "hosts_with_before_sess": 1003,
+  "hosts_with_both": 979,
+  "avg_before_30d_sess": 20.56,
+  "avg_after_30d_sess": 23.68,
+  "change_pct": 15.19,
+  "total_before_sess": 20624,
+  "total_after_sess": 23756,
+  "qid": "2125570636763566128"
+}

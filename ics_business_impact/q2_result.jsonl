@@ -1,0 +1,5 @@
+Query 2125570290574061642 state=RUNNING, waiting for completion...
+[36s] state: RUNNING -> FINISHED
+{"qid":"2125570290574061642","url":"https://wenshu-s3.sankuai.com/v2/wsjr_898/T20261125_204023_39206_apy67.csv?AWSAccessKeyId=SRV_STkYgII727423zKqISimZLlxREvY4nQL&Expires=1795614061&Signature=3xc53lh5fXl0uTGExT4AkOmJdDk%3D","totalRows":1,"materialKey":"401019343484252160"}
+{"columns":["cohort_host_cnt","hosts_with_before_sess","avg_before_30d_sess","avg_after_30d_sess","change_pct","total_before_sess","total_after_sess"]}
+{"avg_after_30d_sess":"0.0","avg_before_30d_sess":"183.27","change_pct":"-100.0","cohort_host_cnt":"1116","hosts_with_before_sess":"1116","total_after_sess":"0","total_before_sess":"204528"}

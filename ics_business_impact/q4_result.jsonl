@@ -1,0 +1,15 @@
+Query 2125571598601572436 state=RUNNING, waiting for completion...
+[9s] state: RUNNING -> FINISHED
+{"qid":"2125571598601572436","url":"https://wenshu-s3.sankuai.com/v2/wsjr_898/T20261125_204534_39165_phzg7.csv?AWSAccessKeyId=SRV_STkYgII727423zKqISimZLlxREvY4nQL&Expires=1795614346&Signature=KZpoYO4POdWqWpFuK48Ze0K9X9k%3D","totalRows":11,"materialKey":"401020537627795456"}
+{"columns":["month","total_session","host_cnt","product_cnt","ai_session_cnt","session_coverage_pct","ai_msg_cnt"]}
+{"ai_msg_cnt":"1663178","ai_session_cnt":"670180","host_cnt":"247245","month":"202501","product_cnt":"771232","session_coverage_pct":"19.87","total_session":"3372466"}
+{"ai_msg_cnt":"1454073","ai_session_cnt":"637061","host_cnt":"245005","month":"202502","product_cnt":"789702","session_coverage_pct":"17.23","total_session":"3697662"}
+{"ai_msg_cnt":"1638296","ai_session_cnt":"676004","host_cnt":"243649","month":"202503","product_cnt":"794244","session_coverage_pct":"17.76","total_session":"3805567"}
+{"ai_msg_cnt":"1744690","ai_session_cnt":"734985","host_cnt":"291918","month":"202504","product_cnt":"936428","session_coverage_pct":"16.27","total_session":"4518158"}
+{"ai_msg_cnt":"1520973","ai_session_cnt":"634359","host_cnt":"295726","month":"202505","product_cnt":"941211","session_coverage_pct":"14.23","total_session":"4456772"}
+{"ai_msg_cnt":"2074390","ai_session_cnt":"857119","host_cnt":"256149","month":"202506","product_cnt":"837177","session_coverage_pct":"18.77","total_session":"4566677"}
+{"ai_msg_cnt":"3161567","ai_session_cnt":"1286317","host_cnt":"290651","month":"202507","product_cnt":"965024","session_coverage_pct":"18.54","total_session":"6939804"}
+{"ai_msg_cnt":"4262666","ai_session_cnt":"1739995","host_cnt":"299876","month":"202508","product_cnt":"992176","session_coverage_pct":"23.26","total_session":"7479632"}
+{"ai_msg_cnt":"4399407","ai_session_cnt":"1846654","host_cnt":"263315","month":"202509","product_cnt":"855546","session_coverage_pct":"45.44","total_session":"4064046"}
+{"ai_msg_cnt":"4945050","ai_session_cnt":"2074513","host_cnt":"269627","month":"202510","product_cnt":"887962","session_coverage_pct":"47.71","total_session":"4347856"}
+{"ai_msg_cnt":"2942449","ai_session_cnt":"1215079","host_cnt":"200404","month":"202511","product_cnt":"659022","session_coverage_pct":"44.36","total_session":"2739152"}

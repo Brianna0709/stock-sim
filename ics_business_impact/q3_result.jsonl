@@ -1,0 +1,10 @@
+Query 2125570792108052538 state=RUNNING, waiting for completion...
+[3m7s] state: RUNNING -> FINISHED
+{"qid":"2125570792108052538","url":"https://wenshu-s3.sankuai.com/v2/wsjr_898/T20261125_204222_39161_fde6e.csv?AWSAccessKeyId=SRV_STkYgII727423zKqISimZLlxREvY4nQL&Expires=1795614332&Signature=pDtLkRupaz3SJnAXZLYYPEZD4RQ%3D","totalRows":6,"materialKey":"401020478042595328"}
+{"columns":["period","ics_group","session_cnt","ai_session_cnt","session_coverage_pct","total_host_msg","ai_msg_cnt","msg_coverage_pct","host_cnt","product_cnt"]}
+{"ai_msg_cnt":"2276","ai_session_cnt":"761","host_cnt":"11647","ics_group":"off","msg_coverage_pct":"0.04","period":"A_2025Jan_Apr","product_cnt":"49002","session_cnt":"742365","session_coverage_pct":"0.1","total_host_msg":"6247065"}
+{"ai_msg_cnt":"5616770","ai_session_cnt":"1972904","host_cnt":"361012","ics_group":"on","msg_coverage_pct":"4.52","period":"A_2025Jan_Apr","product_cnt":"1208898","session_cnt":"14322671","session_coverage_pct":"13.77","total_host_msg":"124234552"}
+{"ai_msg_cnt":"9011","ai_session_cnt":"3629","host_cnt":"38273","ics_group":"off","msg_coverage_pct":"0.08","period":"B_2025May_Aug","product_cnt":"97882","session_cnt":"1263383","session_coverage_pct":"0.29","total_host_msg":"10914537"}
+{"ai_msg_cnt":"10774973","ai_session_cnt":"4319728","host_cnt":"383510","ics_group":"on","msg_coverage_pct":"5.65","period":"B_2025May_Aug","product_cnt":"1312149","session_cnt":"21729927","session_coverage_pct":"19.88","total_host_msg":"190585423"}
+{"ai_msg_cnt":"29600","ai_session_cnt":"13978","host_cnt":"143523","ics_group":"off","msg_coverage_pct":"0.18","period":"C_2025Sep_Nov","product_cnt":"390869","session_cnt":"1946338","session_coverage_pct":"0.72","total_host_msg":"16839488"}
+{"ai_msg_cnt":"11845453","ai_session_cnt":"4760480","host_cnt":"290144","ics_group":"on","msg_coverage_pct":"15.71","period":"C_2025Sep_Nov","product_cnt":"987828","session_cnt":"8975185","session_coverage_pct":"53.04","total_host_msg":"75410203"}

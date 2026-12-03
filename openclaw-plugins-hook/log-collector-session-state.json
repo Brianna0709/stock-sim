@@ -22,11 +22,11 @@
       "carry": ""
     },
     "/root/.openclaw/agents/main/sessions/d667bc11-b300-4d54-b151-6429f3f3884c.jsonl": {
-      "offset": 27335,
+      "offset": 33090,
       "carry": ""
     },
     "/root/.openclaw/agents/main/sessions/04d0f82f-04cd-404d-8d2f-07a9cd8af2c1.jsonl": {
-      "offset": 1779,
+      "offset": 7391,
       "carry": ""
     },
     "/root/.openclaw/agents/main/sessions/be3b1555-a473-4ec7-b3e7-3a3ccbdd1149.jsonl": {
@@ -1301,10 +1301,6 @@
       "offset": 79989,
       "carry": ""
     },
-    "/root/.openclaw/agents/main/sessions/16fd53d1-cda2-4d5e-9ba4-b18228ab3e14.jsonl.reset.2026-10-26T08-48-53.130Z": {
-      "offset": 239083,
-      "carry": ""
-    },
     "/root/.openclaw/agents/main/sessions/846c4c83-1831-4531-9231-c1dfe709ddf4.jsonl": {
       "offset": 102982,
       "carry": ""
@@ -1377,10 +1373,6 @@
       "offset": 33525,
       "carry": ""
     },
-    "/root/.openclaw/agents/main/sessions/a6ae79df-e549-464b-9077-9063f9f4392f.jsonl.reset.2026-10-30T09-10-54.188Z": {
-      "offset": 18241,
-      "carry": ""
-    },
     "/root/.openclaw/agents/main/sessions/9b20d1e3-1a19-4650-a564-c2cfa003e7f1.jsonl": {
       "offset": 109481,
       "carry": ""
@@ -1429,10 +1421,6 @@
       "offset": 74496,
       "carry": ""
     },
-    "/root/.openclaw/agents/main/sessions/ce48c51a-724a-4517-950b-552f60a8a932.jsonl.reset.2026-11-03T09-13-19.108Z": {
-      "offset": 428857,
-      "carry": ""
-    },
     "/root/.openclaw/agents/main/sessions/91ff710e-4c11-44a1-a450-f19fa63b3c35.jsonl": {
       "offset": 131237,
       "carry": ""
@@ -1478,7 +1466,7 @@
       "carry": ""
     },
     "/root/.openclaw/agents/main/sessions/5ec80075-6cda-429d-8b46-faf8d31885fb.jsonl": {
-      "offset": 234392,
+      "offset": 377630,
       "carry": ""
     },
     "/root/.openclaw/agents/main/sessions/6b40e5b1-c378-4937-8679-2cde849d0fb6.jsonl": {
@@ -1690,7 +1678,7 @@
       "carry": ""
     },
     "/root/.openclaw/agents/main/sessions/d5d0960f-f094-41be-80b1-f761add6965e.jsonl.reset.2026-11-18T09-26-51.671Z": {
-      "offset": 0,
+      "offset": 73480,
       "carry": ""
     },
     "/root/.openclaw/agents/main/sessions/e1a01486-77c9-4c8e-895f-25c4084b8fe6.jsonl": {
@@ -1734,7 +1722,7 @@
       "carry": ""
     },
     "/root/.openclaw/agents/main/sessions/12a55b69-a904-49a3-ad1e-593124df2fd8.jsonl.reset.2026-11-20T09-01-48.259Z": {
-      "offset": 0,
+      "offset": 11080,
       "carry": ""
     },
     "/root/.openclaw/agents/main/sessions/4a4c083f-e301-428e-80a0-468c4c32f322.jsonl": {
@@ -1762,11 +1750,7 @@
       "carry": ""
     },
     "/root/.openclaw/agents/main/sessions/09c05f6d-136e-41cc-9e7f-e218558b090b.jsonl.reset.2026-11-22T13-36-12.074Z": {
-      "offset": 0,
-      "carry": ""
-    },
-    "/root/.openclaw/agents/main/sessions/3f63a2e1-67cc-4a67-9d17-b2a6d575a387.jsonl": {
-      "offset": 11652,
+      "offset": 26877,
       "carry": ""
     },
     "/root/.openclaw/agents/main/sessions/223bec4b-a23a-4142-91fb-6f7e3fc44fc5.jsonl": {
@@ -1782,7 +1766,187 @@
       "carry": ""
     },
     "/root/.openclaw/agents/main/sessions/3d96a605-66a4-43a3-b1f4-b1dfe85ee865.jsonl": {
-      "offset": 88761,
+      "offset": 109267,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/13549325-905a-463e-93df-440137a94051.jsonl": {
+      "offset": 3131,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/3f63a2e1-67cc-4a67-9d17-b2a6d575a387.jsonl.reset.2026-11-24T02-46-25.920Z": {
+      "offset": 11652,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/ee4003f5-1e67-40a7-8e60-1ae9a02913dd.jsonl": {
+      "offset": 58837,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/1780adc3-7ad9-43d6-ada7-020cf065d713.jsonl": {
+      "offset": 107974,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/05df28bd-173b-4730-85cf-2b135cf2abd3.jsonl": {
+      "offset": 151209,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/45b15174-da28-402c-bb12-793d6f038d06.jsonl": {
+      "offset": 3133,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/2ec9451d-0fb7-4363-a485-fb5f68c7196f.jsonl": {
+      "offset": 86573,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/526f7df8-77a0-446c-8d84-edc52412c71a.jsonl.reset.2026-11-25T07-50-17.561Z": {
+      "offset": 5838,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/c70a4a9d-62bc-4f96-ab01-e99a3a7ce154.jsonl": {
+      "offset": 229820,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/69c34e41-9b38-47c6-b8bf-efbe6112dba7.jsonl": {
+      "offset": 338869,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/eeccaee8-f7f2-434c-ab09-8f838a1623e4.jsonl": {
+      "offset": 70216,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/56393b8d-d763-4751-a147-bce25ae276ef.jsonl": {
+      "offset": 232155,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/c56c0d04-b15c-4bee-97ad-5ff276a410f6.jsonl": {
+      "offset": 3132,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/9025d099-3f0e-4bb8-b770-7fae43fac18a.jsonl": {
+      "offset": 77372,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/a3f7c547-fc38-4157-9ede-2211a4653c30.jsonl": {
+      "offset": 113636,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/1bbcb1ca-0b18-4054-950b-ac40ec313959.jsonl": {
+      "offset": 289103,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/3aa47f4d-4619-49b9-91af-cd916331a0ec.jsonl": {
+      "offset": 3130,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/cfad0f92-6fae-43f5-80a7-e8d5d90d0261.jsonl.reset.2026-11-27T06-12-09.819Z": {
+      "offset": 155201,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/9f98ff8b-a54d-436b-a5e4-48a177818382.jsonl": {
+      "offset": 37147,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/c3cbf787-0277-4515-b744-700d9630df7c.jsonl": {
+      "offset": 91472,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/f40929bd-2777-42df-b504-b10b14108407.jsonl": {
+      "offset": 124692,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/5af9e9c8-488c-491d-bc88-edca0fa4a949.jsonl": {
+      "offset": 36973,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/5f90f2fc-65ea-416a-b3dc-1df7c38813e1.jsonl": {
+      "offset": 100977,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/49d1355a-cd98-4d48-b614-6bc18d7f0271.jsonl": {
+      "offset": 114597,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/cf41b5d4-f929-4197-b7ca-37395c36426c.jsonl": {
+      "offset": 3132,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/22e3c6e8-8481-4e24-b672-a99cfed20d58.jsonl": {
+      "offset": 72577,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/300bfe3d-2d62-492f-89f1-2d892e746db6.jsonl": {
+      "offset": 3130,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/7ae1728a-1e70-4e5e-957a-c3ea65bc268e.jsonl": {
+      "offset": 70061,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/7507bde7-540f-4672-9f6f-0e19691e3837.jsonl": {
+      "offset": 3130,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/a37ff674-13b9-4dc9-9636-142678a21d44.jsonl": {
+      "offset": 100944,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/fc75b561-8aab-4e5f-bf11-5c05edcc4727.jsonl": {
+      "offset": 107640,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/b06b6e30-5a2e-4577-b10e-76cc234a6bf9.jsonl": {
+      "offset": 246028,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/1dafe17d-c11e-42f2-9503-56fde4d8266e.jsonl": {
+      "offset": 3130,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/a7314126-fd0f-48bb-84bd-bd8973d6b324.jsonl": {
+      "offset": 95579,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/639906dd-4fc5-4b6f-af08-5e49db83df86.jsonl": {
+      "offset": 112845,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/f003096a-82b4-404e-9bbc-ddc57af9a117.jsonl": {
+      "offset": 268855,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/776f0331-847e-447c-9e8a-9ebb9b7f661a.jsonl": {
+      "offset": 3132,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/36393944-5029-4b14-b90a-185aaa5a26bd.jsonl": {
+      "offset": 88711,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/36ab3b5e-f6a3-45ce-bb19-9029575578a4.jsonl": {
+      "offset": 91901,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/c3851aa7-e9a5-43c3-a894-d22b0108704c.jsonl": {
+      "offset": 261337,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/24085969-80a1-4059-bfc5-ff9d9c679f8b.jsonl": {
+      "offset": 6104,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/6534df56-2480-4973-a391-fcbe299555bb.jsonl": {
+      "offset": 3131,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/fd4c4f74-cc29-4d0f-8a62-4d8f6241cc3a.jsonl": {
+      "offset": 76798,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/12452ac0-bcc5-48b8-8a29-d9332b324eef.jsonl": {
+      "offset": 105322,
+      "carry": ""
+    },
+    "/root/.openclaw/agents/main/sessions/0e8f67c0-0344-46ff-9a40-4ea95fae0e58.jsonl": {
+      "offset": 141636,
       "carry": ""
     }
   }

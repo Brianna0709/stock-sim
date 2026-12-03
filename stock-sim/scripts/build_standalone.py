@@ -28,9 +28,8 @@ html = setnum(html, '纳斯达克', mc['nasdaq'], mc['nasdaq_change_pct'])
 html = setnum(html, '道琼斯', mc['dow'], mc['dow_change_pct'])
 
 # --- news line
-html = re.sub(r'📰 三大指数齐跌超2%：七巨头全线走低，英伟达六连跌收$146；Anthropic上市首日+17%市值1.27万亿抽血新云链(Nebius-9.39%/CoreWeave-6.10%)；AMD遭做空机构Hunterbrook指控跌8%；美联储纪要鹰派+美元走强，AI交易全面降温</div>',
-              '📰 黄仁勋辞任后英伟达连续两日拖累大盘(市值跌破4万亿美元)，汇丰下调评级；费半-3.43%芯片股遭抛售，Meta+2.90%领涨七巨头；资金继续从AI硬件流向软件与防御</div>',
-              html)
+NEWSNOTE='📰 11/30收盘：纳指+1.45%、标普+0.65%、道指+0.10%；费半+2.74%，存储/光通信全线大涨；谷歌+7.35%领涨七巨头，特斯拉+3.43%(传特斯拉与SpaceX全股票合并)，微软-1.15%失守500；NVDA+1.37%但11月累跌超25%；本周五11月非农(预期+8.5万)、12/9 FOMC为最大变量'
+html = re.sub(r'📰 (?:(?!</div>).)*', NEWSNOTE, html, count=1)
 
 # --- account summary
 html = re.sub(
@@ -58,16 +57,16 @@ html = re.sub(pat2, rf'\g<1>{cls}\g<2>', html)
 
 # --- positions table rows (current values as of 2026-11-12 build)
 prev = {
-    'QQQ':  {'price': '659.51', 'mv': '17,139.61', 'pnl': '2,139.63', 'pct': '+14.26%', 'chg': '+0.39%'},
-    'NVDA': {'price': '150.96', 'mv': '12,983.95', 'pnl': '-2,016.05', 'pct': '-13.44%',  'chg': '-2.89%'},
-    'MSFT': {'price': '508.29', 'mv': '27,462.50', 'pnl': '7,462.51', 'pct': '+37.31%', 'chg': '+0.40%'},
+    'QQQ':  {'price': '634.86', 'mv': '16,499.00', 'pnl': '1,499.02', 'pct': '+9.99%', 'chg': '+1.43%'},
+    'NVDA': {'price': '151.35', 'mv': '13,017.49', 'pnl': '-1,982.51', 'pct': '-13.22%', 'chg': '+1.37%'},
+    'MSFT': {'price': '490.42', 'mv': '26,497.00', 'pnl': '6,497.01', 'pct': '+32.49%', 'chg': '-1.15%'},
 }
 for sym in ['QQQ', 'NVDA', 'MSFT']:
     pos = data['positions'][sym]
     p = prev[sym]
-    html = html.replace('$' + p['price'], f"${pos['cur_price']:,.2f}")
-    html = html.replace('$' + p['mv'], f"${pos['market_value']:,.2f}")
-    html = html.replace('$' + p['pnl'], f"${pos['unrealized_pnl']:,.2f}")
+    if ('$' + p['price']) in html: html = html.replace('$' + p['price'], f"${pos['cur_price']:,.2f}")
+    if ('$' + p['mv']) in html: html = html.replace('$' + p['mv'], f"${pos['market_value']:,.2f}")
+    if ('$' + p['pnl']) in html: html = html.replace('$' + p['pnl'], f"${pos['unrealized_pnl']:,.2f}")
     sign = '+' if pos['unrealized_pnl_pct'] >= 0 else ''
     html = html.replace(p['pct'], f"{sign}{pos['unrealized_pnl_pct']:.2f}%")
     html = html.replace(p['chg'], f"{'+' if pos['today_chg_pct']>=0 else ''}{pos['today_chg_pct']:.2f}%")
