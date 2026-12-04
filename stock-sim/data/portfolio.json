@@ -7,11 +7,11 @@
   },
   "account": {
     "cash": 50000.03,
-    "total_value": 105698.13,
-    "invested": 55698.1,
-    "total_unrealized_pnl": 5698.13,
-    "daily_pnl": -399.82,
-    "last_update": "2026-12-03",
+    "total_value": 103357.75,
+    "invested": 53357.72,
+    "total_unrealized_pnl": 3357.75,
+    "daily_pnl": -2340.38,
+    "last_update": "2026-12-04",
     "snapshots": [
       {
         "date": "2026-04-01",
@@ -1437,22 +1437,34 @@
         "total_pnl_pct": 5.698,
         "return_pct": 5.698,
         "note": "收盘复盘(12/3周四)：道指51154(-0.20% 七连涨终结) 标普500 7405.98(+0.06%) 纳指24773(+0.34%) | NVDA $150.26(-0.96%) | MSFT $468.41(-1.65%) | QQQ $672.09(+0.87%) | 费半+3.4%存储狂欢(闪迪+11.86%/SK海力士+6.28%/美光+5.42%)，量子计算+网络安全爆发(IonQ+20%/Cloudflare+15%/PANW+14%)；英伟达CEO国会遭质询股价反复最终小跌；Salesforce Q4指引暴雷跌约12%拖累软件股；加密货币概念崩盘(Strategy-17%/Coinbase-11%)；金价+2.65%报3757；布油-2.69%报92.77；美元指数创2025年2月来新高105.06"
+      },
+      {
+        "date": "2026-12-04",
+        "total_value": 103357.75,
+        "cash": 50000.03,
+        "market_value": 53357.72,
+        "invested": 53357.72,
+        "daily_pnl": -2340.38,
+        "total_pnl": 3357.75,
+        "total_pnl_pct": 3.358,
+        "return_pct": 3.358,
+        "note": "收盘复盘(12/4周五)：道指50760.79(-0.77%) 标普500 7297.07(-1.47%) 纳指24186.78(-2.37%) | NVDA $138.81(-7.81%) | MSFT $451.30(-3.66%) | QQQ $655.50(-2.47% 估) | 费半-6.4%，Arm-10.15%/AMD-8.01%/美光-4.47%；两大杀跌主因：①英伟达官宣推迟提交季度10-Q财报引发治理恐慌；②OpenAI营收未达预期，AI资本开支闭环被质疑；11月非农-6000人远逊预期，加息预期回摆、美债收益率下行；资金转向医疗(+1.57%)/房地产(+0.97%)防守板块；金价+2.16%报3758.8；本周标普-0.01%/纳指+0.24%/道指-0.03%；Anthropic 12/21纳入纳斯达克100"
       }
     ],
-    "market_value": 55698.1,
-    "total_pnl": 5698.13,
-    "total_pnl_pct": 5.698,
-    "return_pct": 5.698,
+    "market_value": 53357.72,
+    "total_pnl": 3357.75,
+    "total_pnl_pct": 3.358,
+    "return_pct": 3.358,
     "market_context": {
-      "date": "2026-12-03",
-      "sp500": 7405.98,
-      "sp500_change_pct": 0.06,
-      "nasdaq": 24773.0,
-      "nasdaq_change_pct": 0.34,
-      "dow": 51154.0,
-      "dow_change_pct": -0.2,
-      "sox_change_pct": 3.4,
-      "note": "12/3(周四)收盘：三大指数涨跌不一，道指止步七连涨；费半+3.4%，存储/量子计算/网络安全暴涨，英伟达逆势小跌；微软-1.65%因软件板块被杀（Salesforce指引暴雷）"
+      "date": "2026-12-04",
+      "sp500": 7297.07,
+      "sp500_change_pct": -1.47,
+      "nasdaq": 24186.78,
+      "nasdaq_change_pct": -2.37,
+      "dow": 50760.79,
+      "dow_change_pct": -0.77,
+      "sox_change_pct": -6.4,
+      "note": "12/4(周五)：AI盈利质疑+英伟达推迟10-Q，科技股全面杀估值，费半重挫；防御板块(医疗/房地产)逆势收涨"
     }
   },
   "positions": {
@@ -1460,40 +1472,40 @@
       "shares": 25.9884,
       "cost_price": 577.18,
       "cost_basis": 14999.98,
-      "cur_price": 672.09,
-      "market_value": 17466.54,
-      "pnl": 2466.56,
-      "pnl_pct": 16.44,
-      "today_chg_pct": 0.88,
-      "unrealized_pnl": 2466.56,
-      "unrealized_pnl_pct": 16.44,
-      "prev_price": 666.26
+      "cur_price": 655.5,
+      "market_value": 17035.4,
+      "pnl": 2035.42,
+      "pnl_pct": 13.57,
+      "today_chg_pct": -2.47,
+      "unrealized_pnl": 2035.42,
+      "unrealized_pnl_pct": 13.57,
+      "prev_price": 672.09
     },
     "NVDA": {
       "shares": 86.0092,
       "cost_price": 174.4,
       "cost_basis": 15000.0,
-      "cur_price": 150.26,
-      "market_value": 12923.74,
-      "pnl": -2076.26,
-      "pnl_pct": -13.84,
-      "today_chg_pct": -0.96,
-      "unrealized_pnl": -2076.26,
-      "unrealized_pnl_pct": -13.84,
-      "prev_price": 151.72
+      "cur_price": 138.81,
+      "market_value": 11938.94,
+      "pnl": -3061.06,
+      "pnl_pct": -20.41,
+      "today_chg_pct": -7.62,
+      "unrealized_pnl": -3061.06,
+      "unrealized_pnl_pct": -20.41,
+      "prev_price": 150.26
     },
     "MSFT": {
       "shares": 54.0292,
       "cost_price": 370.17,
       "cost_basis": 19999.99,
-      "cur_price": 468.41,
-      "market_value": 25307.82,
-      "pnl": 5307.83,
-      "pnl_pct": 26.54,
-      "today_chg_pct": -1.65,
-      "unrealized_pnl": 5307.83,
-      "unrealized_pnl_pct": 26.54,
-      "prev_price": 476.29
+      "cur_price": 451.3,
+      "market_value": 24383.38,
+      "pnl": 4383.39,
+      "pnl_pct": 21.92,
+      "today_chg_pct": -3.65,
+      "unrealized_pnl": 4383.39,
+      "unrealized_pnl_pct": 21.92,
+      "prev_price": 468.41
     }
   },
   "trades": [
@@ -2951,6 +2963,18 @@
       "total_pnl_pct": 5.698,
       "return_pct": 5.698,
       "note": "收盘复盘(12/3周四)：道指51154(-0.20% 七连涨终结) 标普500 7405.98(+0.06%) 纳指24773(+0.34%) | NVDA $150.26(-0.96%) | MSFT $468.41(-1.65%) | QQQ $672.09(+0.87%) | 费半+3.4%存储狂欢(闪迪+11.86%/SK海力士+6.28%/美光+5.42%)，量子计算+网络安全爆发(IonQ+20%/Cloudflare+15%/PANW+14%)；英伟达CEO国会遭质询股价反复最终小跌；Salesforce Q4指引暴雷跌约12%拖累软件股；加密货币概念崩盘(Strategy-17%/Coinbase-11%)；金价+2.65%报3757；布油-2.69%报92.77；美元指数创2025年2月来新高105.06"
+    },
+    {
+      "date": "2026-12-04",
+      "total_value": 103357.75,
+      "cash": 50000.03,
+      "market_value": 53357.72,
+      "invested": 53357.72,
+      "daily_pnl": -2340.38,
+      "total_pnl": 3357.75,
+      "total_pnl_pct": 3.358,
+      "return_pct": 3.358,
+      "note": "收盘复盘(12/4周五)：道指50760.79(-0.77%) 标普500 7297.07(-1.47%) 纳指24186.78(-2.37%) | NVDA $138.81(-7.81%) | MSFT $451.30(-3.66%) | QQQ $655.50(-2.47% 估) | 费半-6.4%，Arm-10.15%/AMD-8.01%/美光-4.47%；两大杀跌主因：①英伟达官宣推迟提交季度10-Q财报引发治理恐慌；②OpenAI营收未达预期，AI资本开支闭环被质疑；11月非农-6000人远逊预期，加息预期回摆、美债收益率下行；资金转向医疗(+1.57%)/房地产(+0.97%)防守板块；金价+2.16%报3758.8；本周标普-0.01%/纳指+0.24%/道指-0.03%；Anthropic 12/21纳入纳斯达克100"
     }
   ],
   "pending_plan": []
