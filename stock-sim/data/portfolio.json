@@ -7,11 +7,11 @@
   },
   "account": {
     "cash": 50000.03,
-    "total_value": 102470.28,
-    "invested": 52470.25,
-    "total_unrealized_pnl": 2470.28,
-    "daily_pnl": -887.47,
-    "last_update": "2026-12-07",
+    "total_value": 103820.06,
+    "invested": 53820.03,
+    "total_unrealized_pnl": 3820.06,
+    "daily_pnl": 1349.78,
+    "last_update": "2026-12-08",
     "snapshots": [
       {
         "date": "2026-04-01",
@@ -1461,22 +1461,34 @@
         "total_pnl_pct": 2.47,
         "return_pct": 2.47,
         "note": "收盘复盘(12/7周一)：道指50420.61(-0.67%) 标普500 7222.54(-1.02%) 纳指23826.04(-1.49%) | NVDA $130.87(-5.72% 四连跌累跌16.3%) | MSFT $452.18(+1.90%) | QQQ $645.80(约-1.48% 估) | 费半-3.96%；英伟达首次20年来迟交10-Q并披露内控重大缺陷，GPU安全漏洞引发监管关注；特斯拉与SpaceX终止合并谈判暴跌10.4%；资金轮动出AI硬件：Meta+4%创10月下旬新高、微软/苹果/奈飞涨超1%；存储链继续崩(闪迪-11.4%/美光-6.7%/SK海力士-5%)；金龙指数+1.15%(携程+6%/拼多多+3%)；WTI-2.2%报81.32、黄金+0.54%报3803.6；VIX 23.26(+7.3%)"
+      },
+      {
+        "date": "2026-12-08",
+        "total_value": 103820.06,
+        "cash": 50000.03,
+        "market_value": 53820.03,
+        "invested": 53820.03,
+        "daily_pnl": 1349.78,
+        "total_pnl": 3820.06,
+        "total_pnl_pct": 3.82,
+        "return_pct": 3.82,
+        "note": "收盘复盘(12/8周二)：道指50738.80(+0.63%) 标普500 7257.08(+0.48%) 纳指24026.11(+0.84%) | MSFT $476.88(+3.99% 成交额第5 总裁推动AI安全立法+Tigress目标价上调至710+机构增持) | NVDA $129.86(-0.77% 五连跌 周三10-Q补交截止+黄仁勋周四国会闭门听证+股东诉讼) | QQQ $649.73(+0.86%) | 风格切换明显：企业软件/IT设备领涨(思科+7.95%/IBM+6.31%/CrowdStrike+4.8%)，费半-0.69%(美光-1.91% 伯恩斯坦下调存储目标价称NAND 6个月内见顶)；SpaceX盘中+5.4%后盘后7.98亿股解禁(约1022亿美元)；FOMC第二日，市场定价加息25bp概率约95%，决议北京时间12/10凌晨3点"
       }
     ],
-    "market_value": 52470.25,
-    "total_pnl": 2470.28,
-    "total_pnl_pct": 2.47,
-    "return_pct": 2.47,
+    "market_value": 53820.03,
+    "total_pnl": 3820.06,
+    "total_pnl_pct": 3.82,
+    "return_pct": 3.82,
     "market_context": {
-      "date": "2026-12-07",
-      "sp500": 7222.54,
-      "sp500_change_pct": -1.02,
-      "nasdaq": 23826.04,
-      "nasdaq_change_pct": -1.49,
-      "dow": 50420.61,
-      "dow_change_pct": -0.67,
-      "sox_change_pct": -3.96,
-      "note": "12/7(周一)收盘：科技二连跌，英伟达推迟10-Q+披露内控重大缺陷、特斯拉与SpaceX合并谈判终止领跌；Meta+4%、微软/苹果/奈飞涨超1%，资金从AI硬件轮动到软件与防御；VIX升至23.26；周三FOMC加息25bp概率超94%"
+      "date": "2026-12-08",
+      "sp500": 7257.08,
+      "sp500_change_pct": 0.48,
+      "nasdaq": 24026.11,
+      "nasdaq_change_pct": 0.84,
+      "dow": 50738.8,
+      "dow_change_pct": 0.63,
+      "sox_change_pct": -0.69,
+      "note": "12/8(周二)收盘：两连跌后企稳反弹，纳指领涨+0.84%；软件/IT设备成新主线(思科+7.95%/IBM+6.31%/CrowdStrike+4.8%)，微软+3.99%领涨大盘股；半导体未能跟涨(费半-0.69%，英伟达五连跌)；FOMC第二日，市场定价加息25bp概率约95%，决议北京时间12/10 03:00"
     }
   },
   "positions": {
@@ -1484,40 +1496,40 @@
       "shares": 25.9884,
       "cost_price": 577.18,
       "cost_basis": 14999.98,
-      "cur_price": 645.8,
-      "market_value": 16783.31,
-      "pnl": 1783.33,
-      "pnl_pct": 11.89,
-      "today_chg_pct": -1.48,
-      "unrealized_pnl": 1783.33,
-      "unrealized_pnl_pct": 11.89,
-      "prev_price": 655.5
+      "cur_price": 649.73,
+      "market_value": 16885.44,
+      "pnl": 1885.46,
+      "pnl_pct": 12.57,
+      "today_chg_pct": 0.86,
+      "unrealized_pnl": 1885.46,
+      "unrealized_pnl_pct": 12.57,
+      "prev_price": 645.8
     },
     "NVDA": {
       "shares": 86.0092,
       "cost_price": 174.4,
       "cost_basis": 15000.0,
-      "cur_price": 130.87,
-      "market_value": 11256.02,
-      "pnl": -3743.98,
-      "pnl_pct": -24.96,
-      "today_chg_pct": -5.72,
-      "unrealized_pnl": -3743.98,
-      "unrealized_pnl_pct": -24.96,
-      "prev_price": 138.81
+      "cur_price": 129.86,
+      "market_value": 11169.15,
+      "pnl": -3830.85,
+      "pnl_pct": -25.54,
+      "today_chg_pct": -0.77,
+      "unrealized_pnl": -3830.85,
+      "unrealized_pnl_pct": -25.54,
+      "prev_price": 130.87
     },
     "MSFT": {
       "shares": 54.0292,
       "cost_price": 370.17,
       "cost_basis": 19999.99,
-      "cur_price": 452.18,
-      "market_value": 24430.92,
-      "pnl": 4430.93,
-      "pnl_pct": 22.15,
-      "today_chg_pct": 0.19,
-      "unrealized_pnl": 4430.93,
-      "unrealized_pnl_pct": 22.15,
-      "prev_price": 451.3
+      "cur_price": 476.88,
+      "market_value": 25765.44,
+      "pnl": 5765.45,
+      "pnl_pct": 28.83,
+      "today_chg_pct": 3.99,
+      "unrealized_pnl": 5765.45,
+      "unrealized_pnl_pct": 28.83,
+      "prev_price": 452.18
     }
   },
   "trades": [
@@ -2999,6 +3011,18 @@
       "total_pnl_pct": 2.47,
       "return_pct": 2.47,
       "note": "收盘复盘(12/7周一)：道指50420.61(-0.67%) 标普500 7222.54(-1.02%) 纳指23826.04(-1.49%) | NVDA $130.87(-5.72% 四连跌累跌16.3%) | MSFT $452.18(+1.90%) | QQQ $645.80(约-1.48% 估) | 费半-3.96%；英伟达首次20年来迟交10-Q并披露内控重大缺陷，GPU安全漏洞引发监管关注；特斯拉与SpaceX终止合并谈判暴跌10.4%；资金轮动出AI硬件：Meta+4%创10月下旬新高、微软/苹果/奈飞涨超1%；存储链继续崩(闪迪-11.4%/美光-6.7%/SK海力士-5%)；金龙指数+1.15%(携程+6%/拼多多+3%)；WTI-2.2%报81.32、黄金+0.54%报3803.6；VIX 23.26(+7.3%)"
+    },
+    {
+      "date": "2026-12-08",
+      "total_value": 103820.06,
+      "cash": 50000.03,
+      "market_value": 53820.03,
+      "invested": 53820.03,
+      "daily_pnl": 1349.78,
+      "total_pnl": 3820.06,
+      "total_pnl_pct": 3.82,
+      "return_pct": 3.82,
+      "note": "收盘复盘(12/8周二)：道指50738.80(+0.63%) 标普500 7257.08(+0.48%) 纳指24026.11(+0.84%) | MSFT $476.88(+3.99% 成交额第5 总裁推动AI安全立法+Tigress目标价上调至710+机构增持) | NVDA $129.86(-0.77% 五连跌 周三10-Q补交截止+黄仁勋周四国会闭门听证+股东诉讼) | QQQ $649.73(+0.86%) | 风格切换明显：企业软件/IT设备领涨(思科+7.95%/IBM+6.31%/CrowdStrike+4.8%)，费半-0.69%(美光-1.91% 伯恩斯坦下调存储目标价称NAND 6个月内见顶)；SpaceX盘中+5.4%后盘后7.98亿股解禁(约1022亿美元)；FOMC第二日，市场定价加息25bp概率约95%，决议北京时间12/10凌晨3点"
     }
   ],
   "pending_plan": []
