@@ -8,11 +8,11 @@
   },
   "account": {
     "cash": 50000.03,
-    "total_value": 103982.98,
-    "invested": 53982.95,
-    "total_unrealized_pnl": 3982.98,
-    "daily_pnl": -541.65,
-    "last_update": "2026-12-22",
+    "total_value": 104575.89,
+    "invested": 54575.86,
+    "total_unrealized_pnl": 4575.89,
+    "daily_pnl": 592.91,
+    "last_update": "2026-12-23",
     "snapshots": [
       {
         "date": "2026-04-01",
@@ -1570,22 +1570,34 @@
         "total_pnl_pct": 3.98,
         "return_pct": 3.98,
         "note": "收盘复盘(12/22周二)：道指49781.23(-0.04%) 标普7318.07(-0.42%) 纳指24745.98(-1.08%) 费半-4.57% | NVDA $134.92(-4.60%) | MSFT $462.35(+0.78% 估算) | QQQ $669.46(-1.00% 估算) | 芯片出口管制法案331-0通过+标普下调NVDA评级至AA-，四连涨终结"
+      },
+      {
+        "date": "2026-12-23",
+        "total_value": 104575.89,
+        "cash": 50000.03,
+        "market_value": 54575.86,
+        "invested": 54575.86,
+        "daily_pnl": 592.91,
+        "total_pnl": 4575.89,
+        "total_pnl_pct": 4.58,
+        "return_pct": 4.58,
+        "note": "收盘复盘(12/23周三)：道指50106.46(+0.65%) 标普7378.44(+0.82%) 纳指25028.96(+1.14%) 费半+1.75% | NVDA $140.81(+4.36%) | MSFT $460.21(+0.28%) | QQQ $677.23(+1.20%) | SpaceX 2500亿美元订单传闻+核心PCE符合预期+油价大跌3.6%，芯片股全线反弹"
       }
     ],
-    "market_value": 53982.95,
-    "total_pnl": 3982.98,
-    "total_pnl_pct": 3.98,
-    "return_pct": 3.98,
+    "market_value": 54575.86,
+    "total_pnl": 4575.89,
+    "total_pnl_pct": 4.58,
+    "return_pct": 4.58,
     "market_context": {
-      "date": "2026-12-22",
-      "sp500": 7318.07,
-      "sp500_change_pct": -0.42,
-      "nasdaq": 24745.98,
-      "nasdaq_change_pct": -1.08,
-      "dow": 49781.23,
-      "dow_change_pct": -0.04,
-      "sox_change_pct": -4.57,
-      "note": "12/22(周二)芯片股集体重挫终结四连涨：众议院331-0通过AI芯片出口管制法案送签、标普将NVDA评级AA下调至AA-；道指-0.04%、纳指-1.08%、费半-4.57%；Meta/微软涨超1%、谷歌小涨、苹果微跌；能源逆势(布油91美元上方，RRC+4.59%/EQT+4.42%)；消费者信心指数不及预期；10年美债重回5%上方；圣诞短周：周四平安夜1点提前收盘、周五休市；周三PCE"
+      "date": "2026-12-23",
+      "sp500": 7378.44,
+      "sp500_change_pct": 0.82,
+      "nasdaq": 25028.96,
+      "nasdaq_change_pct": 1.14,
+      "dow": 50106.46,
+      "dow_change_pct": 0.65,
+      "sox_change_pct": 1.75,
+      "note": "12/23(周三)三大指数全线收涨、11大板块全线上涨：11月核心PCE环比0.2%/同比3.4%符合预期、油价大跌(WTI-3.62%报81.29)、SpaceX被曝2027年采购约2500亿美元英伟达芯片、特朗普对出口管制法案表达保留意见；道指重上5万点(+0.65%)、标普+0.82%、纳指+1.14%、费半+1.75%；NVDA+4.36%领涨七巨头、Anthropic+10.91%、AMD/博通/奈飞涨超2%；特斯拉+0.47%、微软+0.28%、苹果+0.26%、亚马逊+0.15%、谷歌-0.17%、Meta-0.25%；VIX 15.68(-9.63%)；10年美债5.029%；明日平安夜半日市(美东13:00收)、周五圣诞休市"
     }
   },
   "positions": {
@@ -1593,40 +1605,40 @@
       "shares": 25.9884,
       "cost_price": 577.18,
       "cost_basis": 14999.98,
-      "cur_price": 669.46,
-      "market_value": 17398.19,
-      "pnl": 2398.21,
-      "pnl_pct": 15.99,
-      "today_chg_pct": -1.0,
-      "unrealized_pnl": 2398.21,
-      "unrealized_pnl_pct": 15.99,
-      "prev_price": 676.22
+      "cur_price": 677.23,
+      "market_value": 17600.12,
+      "pnl": 2600.14,
+      "pnl_pct": 17.33,
+      "today_chg_pct": 1.16,
+      "unrealized_pnl": 2600.14,
+      "unrealized_pnl_pct": 17.33,
+      "prev_price": 669.46
     },
     "NVDA": {
       "shares": 86.0092,
       "cost_price": 174.4,
       "cost_basis": 15000.0,
-      "cur_price": 134.92,
-      "market_value": 11604.36,
-      "pnl": -3395.64,
-      "pnl_pct": -22.64,
-      "today_chg_pct": -4.6,
-      "unrealized_pnl": -3395.64,
-      "unrealized_pnl_pct": -22.64,
-      "prev_price": 141.43
+      "cur_price": 140.81,
+      "market_value": 12110.96,
+      "pnl": -2889.04,
+      "pnl_pct": -19.26,
+      "today_chg_pct": 4.37,
+      "unrealized_pnl": -2889.04,
+      "unrealized_pnl_pct": -19.26,
+      "prev_price": 134.92
     },
     "MSFT": {
       "shares": 54.0292,
       "cost_price": 370.17,
       "cost_basis": 19999.99,
-      "cur_price": 462.35,
-      "market_value": 24980.4,
-      "pnl": 4980.41,
-      "pnl_pct": 24.9,
-      "today_chg_pct": 0.78,
-      "unrealized_pnl": 4980.41,
-      "unrealized_pnl_pct": 24.9,
-      "prev_price": 458.76
+      "cur_price": 460.21,
+      "market_value": 24864.78,
+      "pnl": 4864.79,
+      "pnl_pct": 24.32,
+      "today_chg_pct": -0.46,
+      "unrealized_pnl": 4864.79,
+      "unrealized_pnl_pct": 24.32,
+      "prev_price": 462.35
     }
   },
   "trades": [
@@ -3192,6 +3204,54 @@
       "total_pnl_pct": 3.5753,
       "return_pct": 3.5753,
       "note": "收盘复盘(12/17周四)：纳指24420.18(+4.14%)、标普500 7196.60(+3.19%)、道指48973.79(+2.21%)、费半+8.6% | NVDA $137.77(+11.75%) | MSFT $439.18(+4.00% 估算) | QQQ $692.51(+5.35% 估算) | 连续第二日暴力反弹，三大指数年内收益转正；Anthropic拟举债170亿买NVDA芯片+甲骨文数据中心供气获批+Burry空翻多+四巫日空头回补；标普11大板块全线上涨，科技+5.50%/通信+3.81%领涨；QQQ盘后-0.5%"
+    },
+    {
+      "date": "2026-12-18",
+      "total_value": 105585.03,
+      "cash": 50000.03,
+      "market_value": 55585.0,
+      "invested": 55585.0,
+      "daily_pnl": 2009.74,
+      "total_pnl": 5585.03,
+      "total_pnl_pct": 5.585,
+      "return_pct": 5.585,
+      "note": "收盘复盘(12/18周五)：道指49574.62(+1.23%) 标普500 7301.33(+1.46%) 纳指24888.17(+1.92%) 费半-0.2% | NVDA $139.38(+1.17%) | MSFT $452.15(+2.95%) | QQQ $737.55估(+1.6%) | 四巫日+反弹第三日，V型反转全周纳指+5.51%；Anthropic+12.78%破2万亿；美光指引平淡-6.22%"
+    },
+    {
+      "date": "2026-12-21",
+      "total_value": 104524.63,
+      "cash": 50000.03,
+      "market_value": 54524.6,
+      "invested": 54524.6,
+      "daily_pnl": -1060.4,
+      "total_pnl": 4524.63,
+      "total_pnl_pct": 4.52,
+      "return_pct": 4.52,
+      "note": "收盘复盘(12/21周一)：道指49799.83(+0.45%) 标普7349.16(+0.66%) 纳指25017.28(+0.52%) 费半-0.67% | NVDA $141.43(+1.47%) | MSFT $458.76(+1.46%) | QQQ $676.22(+1.67%) | 四连涨，纳指100调样生效Anthropic首日-7%"
+    },
+    {
+      "date": "2026-12-22",
+      "total_value": 103982.98,
+      "cash": 50000.03,
+      "market_value": 53982.95,
+      "invested": 53982.95,
+      "daily_pnl": -541.65,
+      "total_pnl": 3982.98,
+      "total_pnl_pct": 3.98,
+      "return_pct": 3.98,
+      "note": "收盘复盘(12/22周二)：道指49781.23(-0.04%) 标普7318.07(-0.42%) 纳指24745.98(-1.08%) 费半-4.57% | NVDA $134.92(-4.60%) | MSFT $462.35(+0.78% 估算) | QQQ $669.46(-1.00% 估算) | 芯片出口管制法案331-0通过+标普下调NVDA评级至AA-，四连涨终结"
+    },
+    {
+      "date": "2026-12-23",
+      "total_value": 104575.89,
+      "cash": 50000.03,
+      "market_value": 54575.86,
+      "invested": 54575.86,
+      "daily_pnl": 592.91,
+      "total_pnl": 4575.89,
+      "total_pnl_pct": 4.58,
+      "return_pct": 4.58,
+      "note": "收盘复盘(12/23周三)：道指50106.46(+0.65%) 标普7378.44(+0.82%) 纳指25028.96(+1.14%) 费半+1.75% | NVDA $140.81(+4.36%) | MSFT $460.21(+0.28%) | QQQ $677.23(+1.20%) | SpaceX 2500亿美元订单传闻+核心PCE符合预期+油价大跌3.6%，芯片股全线反弹"
     }
   ],
   "pending_plan": []
